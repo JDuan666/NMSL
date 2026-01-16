@@ -1,0 +1,12 @@
+{
+  "name": "Never Mind the Scandal and Liber",
+  "symbol": "NMSL",
+  "description": "My first SPL token on Solana devnet.",
+  "image": "https://pbs.twimg.com/media/G-0PPyfXkAA364X?format=png",
+  "attributes": [],
+  "properties": {
+    "files": [
+      { "uri": "https://pbs.twimg.com/media/G-0PPyfXkAA364X?format=png", "type": "image/png" }
+    ]
+  }
+}
